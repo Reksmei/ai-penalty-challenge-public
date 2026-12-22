@@ -1,0 +1,15 @@
+fastapi
+google-cloud-firestore
+google-cloud-storage
+firebase-admin
+uvicorn
+python-dotenv
+qrcode
+requests
+tenacity
+google-genai>=3.12.0
+beautifulsoup4
+python-multipart
+imageio-ffmpeg
+pillow
+opencv-python-headless
